@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Lahore Garrison University</div>
+        <nav>
+            <ul>
+                <li><a href="#banner">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#reg">Registration</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="banner">
+        <div>
+        <h1>Welcome to Our University</h1>
+        <p>Shaping the future through knowledge</p>
+    </div>
+    </section>
+    <section class="regi" id="reg">
+        <h2>Student Registration Form</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department">
+                <option>Computer Science</option>
+                <option>Business Administration</option>
+                <option>English Literature</option>
+            </select>
+
+            <label>Gender:</label>
+            <div class="gender-options">
+                <input type="radio" id="male" name="gender" value="male" style="width: 15px;">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" style="width: 15px;">
+                <label for="female">Female</label>
+            </div>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+    <footer id="contact" >
+        
+        <p>Contact Us: 123 University Road, Lahore | Email: info@lgu.edu.pk | Phone: +92 300 1234567</p>
+    </footer>
+</body>
+</html>
